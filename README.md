@@ -1,1 +1,1 @@
-# WEBTECH_PROJECT_PropertyManagementSystem
+# WEBTECHNOLOGIES COURSE PROJECT [Property Management System]
