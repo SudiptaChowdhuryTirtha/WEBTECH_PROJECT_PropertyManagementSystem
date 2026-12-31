@@ -4,6 +4,10 @@ A web application for listing rental homes and arranging visits to them. Owners 
 
 Course project for **CSC 3215: Web Technologies**, Fall 2026-27, Section Z, Group 02, American International University-Bangladesh (AIUB).
 
+## Project Report
+
+[Read the full project report (PDF)](Final_Project_Report.pdf)
+
 ## Features
 
 **Visitors**
