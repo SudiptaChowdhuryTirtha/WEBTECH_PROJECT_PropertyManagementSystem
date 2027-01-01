@@ -1,0 +1,369 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5fb;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+.owner-container {
+    display: block;
+    min-height: 100vh;
+}
+
+.owner-sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #1e293b;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 20px;
+}
+
+.owner-sidebar h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.owner-sidebar p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.owner-sidebar nav {
+    display: block;
+}
+
+.owner-sidebar button,
+.owner-sidebar a {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 10px;
+    background-color: #334155;
+    color: white;
+    border: none;
+    text-align: left;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.owner-sidebar button:hover,
+.owner-sidebar a:hover {
+    background-color: #2563eb;
+}
+
+.owner-main-content {
+    margin-left: 250px;
+    padding: 30px;
+    min-width: 0;
+}
+
+.owner-section {
+    display: none;
+}
+
+#owner-dashboard {
+    display: block;
+}
+
+.owner-section-heading {
+    margin-bottom: 25px;
+}
+
+.owner-section-heading h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: #1e293b;
+}
+
+.owner-section-heading p {
+    color: gray;
+    font-size: 14px;
+}
+
+.owner-stats {
+    display: block;
+    margin-bottom: 30px;
+}
+
+.owner-stat-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+    background-color: white;
+    padding: 25px;
+    margin: 0 1% 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.owner-stat-card h3 {
+    color: #6b7280;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.owner-stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+#owner-recent-properties {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+#owner-recent-properties h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.owner-recent-item {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.owner-recent-item h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.owner-recent-item p {
+    color: gray;
+    font-size: 13px;
+}
+
+.owner-recent-item strong {
+    color: #2563eb;
+    float: right;
+}
+
+#owner-property-form {
+    max-width: 750px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+#owner-property-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#owner-property-form input,
+#owner-property-form select,
+#owner-property-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#owner-property-form input:focus,
+#owner-property-form select:focus,
+#owner-property-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+#owner-property-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+.owner-main-content button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.owner-main-content button:hover {
+    opacity: 0.9;
+}
+
+.owner-add-btn,
+#owner-submit-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+.owner-reset-btn {
+    background-color: #e2e8f0;
+    color: #333;
+}
+
+#owner-property-list {
+    display: block;
+    margin-top: 20px;
+}
+
+.owner-property-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+    margin: 0 1% 20px 0;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.owner-property-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.owner-property-details {
+    padding: 20px;
+}
+
+.owner-property-details h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.owner-property-details p {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.owner-property-price {
+    color: #2563eb !important;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.owner-property-actions {
+    margin-top: 15px;
+}
+
+.owner-edit-btn,
+.owner-delete-btn {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.owner-edit-btn {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.owner-delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+#owner-appointment-list {
+    display: block;
+}
+
+.owner-appointment-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+    margin: 0 1% 20px 0;
+    background-color: white;
+    padding: 22px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.owner-appointment-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+.owner-appointment-card p {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.owner-appointment-actions {
+    margin-top: 15px;
+}
+
+.owner-approve-btn {
+    background-color: #16a34a;
+    color: white;
+}
+
+.owner-reject-btn {
+    background-color: #dc2626;
+    color: white;
+}
+
+.owner-empty-message {
+    text-align: center;
+    color: gray;
+    padding: 20px;
+}
+@media screen and (max-width: 768px) {
+
+    .owner-sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .owner-main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .owner-stat-card {
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .owner-property-card,
+    .owner-appointment-card {
+        display: block;
+        width: 100%;
+    }
+
+    #owner-property-form {
+        width: 100%;
+    }
+
+    .owner-recent-item strong {
+        float: none;
+        display: block;
+        margin-top: 10px;
+    }
+}
