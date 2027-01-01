@@ -1,6 +1,6 @@
     <main>
       <section class="banner">
-        <h1>Find a home to rent in Dhaka</h1>
+        <h1>Find your home with us</h1>
         <p>Search by area, compare rents and book a visit online.</p>
 
         <form class="search-bar" method="get" action="index.php#listings">
