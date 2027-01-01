@@ -105,9 +105,9 @@ Four tables: `users`, `properties`, `appointments` and `favorites`. Relationship
 
 ## Team
 
-| Name | Role |
-|---|---|
-| Sudipta Chowdhury Tirtha | Leader |
-| Miftahul Jannat | Member |
-| Md Ruhul Amin | Member |
-| Rinko Rani Vadra | Member |
+| Name | Role | Worked On |
+|---|---|---|
+| Sudipta Chowdhury Tirtha | Leader | Home, Registration, Login, shared config, database and documentation |
+| Miftahul Jannat | Member | Renter panel |
+| Md Ruhul Amin | Member | Admin panel |
+| Rinko Rani Vadra | Member | Owner panel |
